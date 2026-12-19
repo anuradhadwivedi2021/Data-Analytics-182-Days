@@ -1,0 +1,1 @@
+My 182-day Data Analytics journey covering SQL Server, SSMS, Advanced SQL, Excel, Power BI, DAX, Power Query, Mathematics, Linear Algebra, Calculus, Statistics, Probability, business intelligence, and real-world analytics projects.
