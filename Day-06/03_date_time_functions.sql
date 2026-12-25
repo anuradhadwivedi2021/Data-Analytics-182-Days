@@ -1,0 +1,10 @@
+-- Date and Time Functions
+
+SELECT GETDATE() AS Current_DateTime;
+SELECT YEAR(GETDATE()) AS Current_Year;
+SELECT MONTH(GETDATE()) AS Current_Month;
+SELECT DAY(GETDATE()) AS Current_Day;
+SELECT DATEADD(DAY, 10, GETDATE()) AS Future_Date;
+SELECT DATEDIFF(DAY, '2026-12-01', '2026-12-25') AS Days_Difference;
+SELECT DATENAME(MONTH, GETDATE()) AS Month_Name;
+SELECT EOMONTH(GETDATE()) AS Month_End;
